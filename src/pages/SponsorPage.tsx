@@ -136,7 +136,7 @@ const SponsorPage = () => {
           <p className="text-muted-foreground">
             All sponsorships are tax-deductible. Interested in sponsoring or have questions about a custom package?
           </p>
-          <Button onClick={() => navigate("/contact")} size="lg">
+          <Button onClick={() => navigate("/contact")} size="lg" className="bg-foreground text-background hover:bg-foreground/90">
             <Mail className="h-4 w-4 mr-2" />
             Get in Touch
           </Button>
